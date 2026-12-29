@@ -1,0 +1,80 @@
+{
+ "background_color": "#071f18",
+ "description": "Livros, produtos, sites, plataformas e redes de Evaldo Poeta Terapeuta em um só lugar.",
+ "display": "standalone",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "lang": "pt-BR",
+ "name": "Evaldo Poeta Terapeuta",
+ "orientation": "portrait",
+ "scope": "./",
+ "short_name": "Evaldo Poeta",
+ "start_url": "./",
+ "theme_color": "#0a2e23",
+ "shortcuts": [
+  {
+   "name": "Livros",
+   "short_name": "Livros",
+   "url": "./#livros",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Sites e plataformas",
+   "short_name": "Sites",
+   "url": "./#sites",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Redes",
+   "short_name": "Redes",
+   "url": "./#redes",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "História",
+   "short_name": "História",
+   "url": "./#historia",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  }
+ ]
+}

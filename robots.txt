@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oevaldopoeta.vercel.app/sitemap.xml
